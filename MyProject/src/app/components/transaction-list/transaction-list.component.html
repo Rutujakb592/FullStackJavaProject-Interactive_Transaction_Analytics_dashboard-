@@ -1,0 +1,30 @@
+
+<h2 class="section-title">Transaction Explorer: </h2> 
+
+<!-- 🔍 Filter UI -->
+<div class="filter-bar">
+  <input type="text" placeholder="Search by item or category" [(ngModel)]="searchText" (ngModelChange)="applyFilter()" />
+
+  <select [(ngModel)]="selectedCategory" (change)="applyFilter()">
+    <option value="">All Categories</option>
+    <option *ngFor="let cat of categories" [value]="cat">{{ cat }}</option>
+  </select>
+
+  <select [(ngModel)]="selectedPriceRange" (change)="applyFilter()">
+    <option value="">All Prices</option>
+    <option value="0-100">0 - 100</option>
+    <option value="101-500">101 - 500</option>
+    <option value="501-1000">501 - 1000</option>
+    <option value="1000-2000">1000 - 2000</option>
+    <option value="2000-3000">2000 - 3000</option>
+  </select>
+</div>
+
+<!-- 🧾 Filtered List -->
+<ul>
+  <li *ngFor="let t of filteredTransactions">
+    {{ t.item }} | ₹{{ t.amount }} | {{ t.category }}
+  </li>
+</ul>
+
+  

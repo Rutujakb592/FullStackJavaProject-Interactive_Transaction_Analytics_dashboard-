@@ -1,0 +1,10 @@
+
+<h2 class="title">Sales Distribution:  </h2>
+<div *ngIf="isBrowser">
+  
+  <canvas baseChart
+    [data]="pieChartData"
+    [type]="'pie'"
+    [options]="pieChartOptions">
+  </canvas>
+</div>

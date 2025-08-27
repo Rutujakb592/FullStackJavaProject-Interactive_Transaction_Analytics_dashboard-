@@ -1,0 +1,36 @@
+
+.section-title{
+  text-align: left;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Georgia', serif;
+  color: #333;
+  margin-bottom: 30px;
+
+}
+
+.transaction-list {
+    padding: 10px;
+  }
+  
+  .transaction-list ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .transaction-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  input, select {
+    padding: 5px;
+  }
+  
+  

@@ -1,0 +1,41 @@
+.summary-container {
+    background-color: #f4f6f8;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .summary-container h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+  }
+  
+  .summary-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px 25px;
+  }
+  
+  .summary-box p {
+    font-size: 18px;
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #444;
+  }
+  
+  .summary-box p strong {
+    font-weight: 600;
+    color: #222;
+  }
+  
+  .summary-box span {
+    font-weight: bold;
+    color: #2d6cdf;
+  }
+  

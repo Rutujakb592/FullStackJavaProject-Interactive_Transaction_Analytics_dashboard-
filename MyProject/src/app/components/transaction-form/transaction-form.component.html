@@ -1,0 +1,33 @@
+<br>
+<h1 class="project-title">"Interactive Transaction Analytics Dashboard"</h1>
+
+<h2 class="form-title">Transaction Entry: </h2>
+
+<form #transactionForm="ngForm" (ngSubmit)="onSubmit()" novalidate>
+  <div>
+    <label for="item">Item:</label>
+    <input id="item" name="item" [(ngModel)]="transaction.item" required #item="ngModel" />
+    <div *ngIf="item.invalid && item.touched" class="error">
+      Item is required.
+    </div>
+  </div>
+
+  <div>
+    <label for="category">Category:</label>
+    <input id="category" name="category" [(ngModel)]="transaction.category" required #category="ngModel" />
+    <div *ngIf="category.invalid && category.touched" class="error">
+      Category is required.
+    </div>
+  </div>
+
+  <div>
+    <label for="amount">Amount:</label>
+    <input id="amount" name="amount" type="number" [(ngModel)]="transaction.amount" required min="1" #amount="ngModel" />
+    <div *ngIf="amount.invalid && amount.touched" class="error">
+      Amount must be greater than 0.
+    </div>
+  </div>
+
+  <button type="submit" [disabled]="transactionForm.invalid">Submit</button>
+  <br><br>
+</form>

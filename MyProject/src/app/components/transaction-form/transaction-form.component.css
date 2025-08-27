@@ -1,0 +1,55 @@
+
+.project-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Georgia', serif;
+  color: #333;
+  margin-bottom: 30px;
+  text-transform: capitalize;
+}
+
+.form-title{
+  text-align: left;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Georgia', serif;
+  color: #333;
+  margin-bottom: 30px;
+
+}
+
+
+.form-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 1rem;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+  }
+  
+  label {
+    display: block;
+    margin-top: 10px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+  }
+  
+  button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .error {
+    color: red;
+    font-size: 0.85em;
+  }

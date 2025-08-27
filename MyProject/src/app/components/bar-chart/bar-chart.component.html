@@ -1,0 +1,12 @@
+<div *ngIf="isBrowser">
+  <h2 class="title">Monthly sales data:  </h2>
+  <p><strong>X-axis:</strong> Months of the year</p>
+  <p><strong>Y-axis:</strong> Percentage of total sales</p>
+
+  <canvas
+    baseChart
+    [data]="barChartData"
+    [options]="barChartOptions"
+    [type]="'bar'">
+  </canvas>
+</div>
